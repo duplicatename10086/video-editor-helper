@@ -1,0 +1,27 @@
+# ===== 密钥与配置（绝不能上传）=====
+*key*.txt
+*key*.json
+*secret*
+config.json
+*.pem
+*.env
+gh_pat.txt
+
+# ===== 编译/打包产物 =====
+*.exe
+build/
+dist/
+release/*.exe
+dist_v2/
+.build_release/
+.spec_release/
+*.spec
+*.pkg
+
+# ===== Python 缓存 =====
+__pycache__/
+*.pyc
+
+# ===== 用户数据/草稿 =====
+草稿箱文件夹/
+*.log
